@@ -1,0 +1,26 @@
+body {
+    color: purple;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid gray;
+}
+
+h1 {
+    color: blue;
+}
+
+.heading {
+    color: green;
+}
+
+#title {
+    color: red;
+}
+
+/*
+SPECIFICITY SCORES
+    1. Inline style   = 1, 0, 0, 0
+    2. ID (#title)    = 0, 1, 0, 0
+    3. Class (.heading)    = 0, 0, 1, 0
+    4. Element (h1)   = 0, 0, 0, 1
+    5. .box h1        = 0, 0, 1, 1
+*/

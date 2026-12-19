@@ -1,0 +1,72 @@
+/* :root {
+    --PRIMARY: #243B53;
+    --ACCENT: #2C7A7B;
+    --TEXT:  #334155;
+    --BACKGROUND:  #F4F7FA;
+    --WHITE: #FFFFFF;
+} */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F4F7FA;
+    color: hsl(215, 25%, 27%);
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+}
+
+h1, h2, h3 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #243a52;
+    letter-spacing: 0.05rem;
+}
+
+.hero {
+    background-image: url('../images/hero-img.jfif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 2rem;
+    text-align:center;
+    color: rgb(255, 255, 255); 
+}
+
+#main-title {
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+p {
+    font-size: 0.875rem;
+    line-height: 1.6;
+}
+
+ul li, ol li {
+    line-height: 1.6;
+}
+
+nav a {
+    /* text-decoration: none; */
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+.top {
+    color: #243B53;
+    font-weight:500;
+}
+
+footer {
+    background-color:#2C7A7B;
+    color: hsl(0, 0%, 100%);
+    padding: 1rem;
+    text-align: center;
+}
