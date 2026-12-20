@@ -31,6 +31,8 @@ h1, h2, h3 {
     padding: 2rem;
     text-align:center;
     color: rgb(255, 255, 255); 
+    position: sticky;
+    top: 0;
 }
 
 #main-title {
@@ -60,8 +62,16 @@ a:hover {
 }
 
 .top {
-    color: #243B53;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 200;
+    padding: 8px 15px;
+    border-radius: 2rem;
     font-weight:500;
+    background-color: #0b2a6b;
+    color: white;
+    text-decoration: none;
 }
 
 footer {
