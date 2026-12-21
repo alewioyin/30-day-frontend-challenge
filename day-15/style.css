@@ -66,9 +66,7 @@ a  {
 
 footer {
     display: flex;
-    flex-direction: row-reverse;
     justify-content: center;
-    gap: 0.5rem;
     padding: 20px 0;
     font-size: 0.75rem;
     background-color: #243B53;
