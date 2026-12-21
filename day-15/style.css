@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #334155;
+    line-height: 1.6;
+}
+
+a  {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #243B53;
+    padding: 1.5rem;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    text-align: center;
+    background-color: #F4F7FA;
+    padding: 1rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: #243B53;
+}
+
+.services {
+    padding: 1rem;
+    text-align: center;
+}
+
+.service-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.service-card {
+    flex: 1 1 250px;
+    padding: 25px;
+    background-color: #F4F7FA;
+    border-radius: 8px;
+}
+
+footer {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 20px 0;
+    font-size: 0.75rem;
+    background-color: #243B53;
+    color: white;
+    margin-top: 2rem;
+}
