@@ -67,6 +67,7 @@ button, input, textarea {
 .header {
     display: grid;
     place-content: center;
+    align-items: center;
     gap: 0.75rem;
     position: sticky;
     top: 0;
@@ -76,22 +77,15 @@ button, input, textarea {
     border-bottom: 1px solid var(--neutral);
 }
 
-.brand {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-}
-
-.brand_logo {
-    width: 30px;
-    object-fit: contain;
-}
-
 .brand_name {
-    font-size: 1.325rem;
+    font-size: 1.5rem;
     font-weight: 700;
     white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    width: fit-content;
+    text-align: center;
+    justify-self: center;
 }
 
 .navbars {
@@ -188,7 +182,6 @@ button, input, textarea {
 .service_cards {
     display: flex;
     flex-direction: column;
-   /*  flex-wrap: wrap; */
     gap: 0.875rem;
     align-items: center;
     justify-content: center;
@@ -387,8 +380,8 @@ footer nav ul a:hover {
         justify-content: space-between;
     }
 
-    .brand {
-        justify-content: start
+    .brand_name {
+        justify-self: self-start;
     }
 
     .navlinks {
@@ -439,8 +432,7 @@ footer nav ul a:hover {
 
     .contact_form {
         margin: 0;
-    }
-    
+    }   
 }
 
 @media (min-width: 1200px) {
@@ -455,5 +447,4 @@ footer nav ul a:hover {
     .gallery {
         grid-template-columns: 30% 70%;
     }
-
 }
