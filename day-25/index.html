@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event & Form Handling | JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Event -->
+    <section>
+        <h2>JavaScript Events</h2>
+        <p id="number">0</p>
+        <div>
+            <button type="button" id="addButton">+</button>
+            <button type="button" id="subtractButton">-</button>
+            <button type="button" id="resetButton">Reset</button>
+        </div>
+    </section>
+<hr>
+    <!-- Form Handling -->
+     <section>
+        <h2>JavaScript Form Handling</h2>
+
+        <div class="inputField">
+            <label for="name">Enter your name</label>
+            <input type="text" name="name" id="name">
+            <p class="greeting"></p>
+        </div>
+
+        <form id="registerForm">
+            <h3>Sign Up</h3>
+            <div class="inputField">
+                <label for="fullName">Name</label>
+                <input type="text" name="fullName" id="fullName" placeholder="Enter your full name">
+            </div>
+            <div class="inputField">
+                <label for="email">Email</label>
+                <input type="text" name="email" id="email" placeholder="Enter your email address">
+            </div>
+
+            <button type="submit">Sign Up</button>
+
+            <p class="message"></p>
+        </form>
+     </section>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
